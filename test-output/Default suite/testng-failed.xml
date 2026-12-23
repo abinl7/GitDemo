@@ -1,17 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Default test(failed)">
+<suite thread-count="3" parallel="tests" name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="3" name="Default test-0(failed)">
+    <parameter name="platform" value="0"/>
     <classes>
-      <class name="ExerciseProjects.SettingsAppTests.SettingsAppsTests">
+      <class name="org.rahulshettyacademy.eCommerce_tc_cloud">
         <methods>
-          <include name="SetLockScreenWallPaper"/>
+          <include name="ConfigureAppium"/>
+          <include name="FillForm_ErrorValidation"/>
           <include name="tearDown"/>
-          <include name="launchInstalledApp"/>
-          <include name="SetHomeScreenWallPaper"/>
-          <include name="presetup"/>
         </methods>
-      </class> <!-- ExerciseProjects.SettingsAppTests.SettingsAppsTests -->
+      </class> <!-- org.rahulshettyacademy.eCommerce_tc_cloud -->
     </classes>
-  </test> <!-- Default test(failed) -->
+  </test> <!-- Default test-0(failed) -->
+  <test thread-count="3" name="Default test-1(failed)">
+    <parameter name="platform" value="1"/>
+    <classes>
+      <class name="org.rahulshettyacademy.eCommerce_tc_cloud">
+        <methods>
+          <include name="ConfigureAppium"/>
+          <include name="FillForm_ErrorValidation"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- org.rahulshettyacademy.eCommerce_tc_cloud -->
+    </classes>
+  </test> <!-- Default test-1(failed) -->
+  <test thread-count="3" name="Default test-2(failed)">
+    <parameter name="platform" value="2"/>
+    <classes>
+      <class name="org.rahulshettyacademy.eCommerce_tc_cloud">
+        <methods>
+          <include name="ConfigureAppium"/>
+          <include name="FillForm_ErrorValidation"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- org.rahulshettyacademy.eCommerce_tc_cloud -->
+    </classes>
+  </test> <!-- Default test-2(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
